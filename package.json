@@ -1,0 +1,36 @@
+{
+  "name": "apple-health-viewer",
+  "version": "2.0.0",
+  "description": "Visualiseur pour données Apple Health avec architecture scalable",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "parse": "node parse-health-data.js",
+    "dev": "npm run parse && npm start",
+    "test": "node test-structure.mjs",
+    "import": "node update-export.js",
+    "help": "node quick-start.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "health-data"
+  },
+  "keywords": [
+    "apple",
+    "health",
+    "data",
+    "visualization",
+    "json",
+    "xml",
+    "parser"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "fast-xml-parser": "^4.3.6"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
